@@ -1,0 +1,6 @@
+==== pass.txt =====
+123456
+password
+qwerty
+msfadmin
+

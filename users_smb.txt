@@ -1,0 +1,10 @@
+===== users_smb.txt =====
+msfadmin
+user
+root
+service
+postgres
+mysql
+ftp
+backup
+

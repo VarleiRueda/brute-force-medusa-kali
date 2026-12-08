@@ -1,0 +1,6 @@
+===== users.txt =====
+user
+msfadmin
+admin
+root
+

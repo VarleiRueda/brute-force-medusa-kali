@@ -1,0 +1,5 @@
+===== pass_smb.txt =====
+msfadmin
+password
+123456
+toor
