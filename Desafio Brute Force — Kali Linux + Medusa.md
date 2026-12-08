@@ -1,4 +1,4 @@
-# Desafio Brute Force — Kali Linux + Medusa
+README.md
 
 Dec 7, 2026 · @Varlei
 
